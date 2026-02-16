@@ -1,0 +1,26 @@
+*{
+  padding: 0px;
+  margin: 0px;
+}
+.Head{
+  width: 800px;
+  background: #d4c3c3;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+
+}
+h1, h2 {
+  text-align: center;
+}
+body{
+  padding: 20px;
+}
+section{
+  justify-content: center;
+  margin: 20px 0;
+  gap: 75px;
+  
+  
+}
